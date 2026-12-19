@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026년 12월 19일(토) 14:38:17 KST",
+  "updated_at": "2026년 12월 19일(토) 20:45:21 KST",
   "macro_indicators": [
     {
       "name": "원/달러 환율",
@@ -21,14 +21,14 @@
     },
     {
       "name": "비트코인 (BTC)",
-      "value": "63,629,000원 ($46,108)",
-      "change": "+2.68%",
+      "value": "63,903,000원 ($46,307)",
+      "change": "+3.12%",
       "status": "업비트/KRW"
     },
     {
       "name": "이더리움 (ETH)",
-      "value": "2,111,000원 ($1,530)",
-      "change": "+2.83%",
+      "value": "2,124,000원 ($1,539)",
+      "change": "+3.46%",
       "status": "업비트/KRW"
     },
     {
@@ -82,49 +82,27 @@
       "change": "+0.15%"
     }
   ],
-  "detailed_capital_flow_report": "\n        <div class=\"bg-gray-50 p-6 rounded-2xl border border-gray-200 space-y-6\">\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-red-600\">🔥</span> 1. 월가 자금 유입 대표 섹터 & 주요 기업 심층 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              이번 장에서는 엔비디아(NVDA), 마이크로소프트(MSFT), 메타(META) 등 AI 핵심 빅테크 기업들로 대규모 기관 자금 매수세가 강하게 유입되었습니다. 차세대 AI 클라우드 데이터센터 투자 확대 호재에 힘입어 관련 하드웨어 밸류체인이 강세를 이끌었습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-blue-600\">🔵</span> 2. 하방 압력 섹터 & 차익실현 유출 원인 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미 국채 10년물 금리가 4.979% 수준으로 오르며 밸류에이션 경계감이 부각되었습니다. 이에 따라 러셀 2000 소형주 및 부채 비율이 높은 전통 제조업 섹터는 차익실현 압력을 받았습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-indigo-600\">🌐</span> 3. 매크로 지표(금리/환율/VIX) & 가상자산 자금 흐름\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              원/달러 환율은 1,380.50원선, VIX 공포지수는 17.39를 기록하고 있습니다. 가상자산 시장에서는 비트코인(63,629,000원 ($46,108))이 범주 내 박스권 흐름을 유지 중입니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-emerald-600\">🇰🇷</span> 4. 한국 증시(국장) 연계 심층 대응 & 개별 수혜주 전략\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미장 AI 반도체 강세에 연동되어 국내 삼성전자, SK하이닉스, 한미반도체 등 HBM 및 반도체 장비 밸류체인으로의 외국인 수급 유입이 기대됩니다. 장초반 외국인 수급 지지를 확인한 뒤 대안 섹터와 함께 분할 대응하는 전략이 유효합니다.\n            </p>\n          </div>\n        </div>\n        ",
+  "detailed_capital_flow_report": "\n        <div class=\"bg-gray-50 p-6 rounded-2xl border border-gray-200 space-y-6\">\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-red-600\">🔥</span> 1. 월가 자금 유입 대표 섹터 & 주요 기업 심층 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              이번 장에서는 엔비디아(NVDA), 마이크로소프트(MSFT), 메타(META) 등 AI 핵심 빅테크 기업들로 대규모 기관 자금 매수세가 강하게 유입되었습니다. 차세대 AI 클라우드 데이터센터 투자 확대 호재에 힘입어 관련 하드웨어 밸류체인이 강세를 이끌었습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-blue-600\">🔵</span> 2. 하방 압력 섹터 & 차익실현 유출 원인 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미 국채 10년물 금리가 4.979% 수준으로 오르며 밸류에이션 경계감이 부각되었습니다. 이에 따라 러셀 2000 소형주 및 부채 비율이 높은 전통 제조업 섹터는 차익실현 압력을 받았습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-indigo-600\">🌐</span> 3. 매크로 지표(금리/환율/VIX) & 가상자산 자금 흐름\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              원/달러 환율은 1,380.50원선, VIX 공포지수는 17.39를 기록하고 있습니다. 가상자산 시장에서는 비트코인(63,903,000원 ($46,307))이 범주 내 박스권 흐름을 유지 중입니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-emerald-600\">🇰🇷</span> 4. 한국 증시(국장) 연계 심층 대응 & 개별 수혜주 전략\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미장 AI 반도체 강세에 연동되어 국내 삼성전자, SK하이닉스, 한미반도체 등 HBM 및 반도체 장비 밸류체인으로의 외국인 수급 유입이 기대됩니다. 장초반 외국인 수급 지지를 확인한 뒤 대안 섹터와 함께 분할 대응하는 전략이 유효합니다.\n            </p>\n          </div>\n        </div>\n        ",
   "categorized_news": [
     {
-      "title": "테슬라·스페이스X 합병 논의 중단, 가치평가 이견",
+      "title": "FMC 증권 집단소송, 2026년 전망 관련 투자자 기만 주장",
       "source": "byul.ai",
-      "time_ago": "11일 전",
-      "category": "💻 기술/AI",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Bd2ctZlhjWnNyaTJCbVhvZDdwLXg1VmR4WkdtY0tUV2xEcElYb1FRc21UQW0wZ0hVa2tDUmRUZlR5OVhpWlYyZFp4bzlYc3ROZVNHRmdWWDk?oc=5",
+      "time_ago": "9일 전",
+      "category": "⚡ 속보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLa0dqZjZUeDA0cXJUOS1vTTZCQV9LOFp0WjRQV19tUU5hc2lCMFZmeEo3ZFF5UHAyQ3hKQXpkRXZueVkyaVJDS1ZvWkp4MnZiZkVJLWhwSEY?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[테슬라·스페이스X 합병 논의 중단, 가치평가 이견] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[FMC 증권 집단소송, 2026년 전망 관련 투자자 기만 주장] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "트럼프 행정부, 베네수엘라 주요 결정 주도하고 석유 수입 관리",
+      "title": "XRP 0.78달러, 단기 이평선 밑으로 밀려",
       "source": "byul.ai",
       "time_ago": "7일 전",
-      "category": "🇰🇷 국내증시",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0I3LTVqaGtob3h2SFlXUHVDcUFrOEdxdXBoMDlMQzdXWFkzU2RrNnlnZFhzRFctZUtvUW5oSDdLRXVuNnhTWThSX29ORHFBNTdveFVnOHk?oc=5",
-      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[트럼프 행정부, 베네수엘라 주요 결정 주도하고 석유 수입 관리] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
-      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
-      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
-    },
-    {
-      "title": "암호화폐 공포·탐욕 지수 6점, 극도의 공포 속 투자 변수",
-      "source": "byul.ai",
-      "time_ago": "4일 전",
-      "category": "🪙 가상자산",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ReFVKTXdVSjJyeUlXOWxkZVVuU0swRUpsTkJmei04aXdsblNQWWFhN3RhN1ZaUmxDVGw5bm1mYVJwZEpNNDQwMlhmRzRRWW5tSlJZcUl5RFo?oc=5",
-      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[암호화폐 공포·탐욕 지수 6점, 극도의 공포 속 투자 변수] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
-      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
-      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
-    },
-    {
-      "title": "AMD·IQM, 양자컴퓨터와 GPU 결합해 분자 에너지 추정",
-      "source": "byul.ai",
-      "time_ago": "11일 전",
       "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xcWZJOXhFcHJ5N01nVlJ4MUpOVWRJQ0pobzRJYXdyaVozc3doNVdiWGs2OUxjSGRVTGRxcW1tSE9ZMDFCMHRBd3RZbGRnWFltOThoMldiVW8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HUU8teTVIUzYwRnlFWWFGTU1yN0VjZW83VjNaMmsteWlkeDNRei1PSGd5cUljZ21wZ0F5em5EXzBqeWw5SmR1aU5OQ1lEdFRnanFLamltRzI?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[AMD·IQM, 양자컴퓨터와 GPU 결합해 분자 에너지 추정] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[XRP 0.78달러, 단기 이평선 밑으로 밀려] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
@@ -140,31 +118,20 @@
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "월가의 우려, 증시 반등 전 더 깊은 매도세 필요할 수도",
+      "title": "미국·인도 무역협정 서명, 관세율은 아직 불명확",
       "source": "byul.ai",
-      "time_ago": "5일 전",
+      "time_ago": "4일 전",
       "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42aGpjdVRWM0Q3eEROZEF1bXFtVTBMOGZPM05mRF9BM09McjhobkRTVTNLWFlBY0NLQ2FvMHRnQk5jbXJ3dmZMcHBLcmp4VEI2SEpBLXVDaHk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LRXRZN29IQlduTUtTSWdRSXdUTGtjNUVONTlkNldSejl0UzUyd1lzVFFPRW9BUGxUOGFveFlhdWNyUnFHNmRwaE8ySDY4ckRVQjNwWlN5Y1o?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[월가의 우려, 증시 반등 전 더 깊은 매도세 필요할 수도] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
-      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
-      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
-    },
-    {
-      "title": "독일 가스발전 사상 최대, 화석연료 다시 늘린 배경",
-      "source": "byul.ai",
-      "time_ago": "5일 전",
-      "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80a2VQNHRWbUpDSmRsb3gxSXlDQkdjNVVIMElyX3hGaENHWk9IdllLcklsTVpqRkxIMDJubHM2QXByT0hkU25IQll3d0dnRXRJNEtJSEMydUQ?oc=5",
-      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[독일 가스발전 사상 최대, 화석연료 다시 늘린 배경] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[미국·인도 무역협정 서명, 관세율은 아직 불명확] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
       "title": "마이크로소프트, 주요 이평선 밑 주가와 엇갈린 월가 목표가",
       "source": "byul.ai",
-      "time_ago": "6일 전",
+      "time_ago": "7일 전",
       "category": "⚡ 속보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43a2l3bkVIMnVhYS1WaDlmemhxcHpORnZIbGpEdk5vaG9Lck11bkJDd0M0T1pLdjBfUE1ld2JDN3BSclYydHpNMWFoTTQ3VlFmYm45SHRrZG0?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
@@ -186,7 +153,7 @@
     {
       "title": "금값 3,700달러 상회, 3,757달러 저항선 시험",
       "source": "byul.ai",
-      "time_ago": "6일 전",
+      "time_ago": "7일 전",
       "category": "⚡ 속보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmcDNSREQ4cXZ0cTFOQ3NwRXpMOGhhWlQ4V05KQ3gyWEJmekc5SkxKQ3V6S1U2YWhsaHNVUlFDVFdDNnhpTVNxSXZoT2dvcjRUR2RyTWF5MXU?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
@@ -195,57 +162,90 @@
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "코인베이스 99.78달러에 지지선 시험대, 거래량 적은 하락",
+      "title": "오라클·마이크론 실적 앞두고 주목할 AI 투자 변수",
       "source": "byul.ai",
-      "time_ago": "4일 전",
-      "category": "🪙 가상자산",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zSEN4a0ZTaE96cERZM0ZWd2hLTExWNmFYbnd4dkhFaU1MajV6OFdHNFlfU00td3Q5Y2FIYTlSYWdiWFdweTc5c0RTMHZsRm5jMHdJb2Z3WEs?oc=5",
+      "time_ago": "6일 전",
+      "category": "💻 기술/AI",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvaFZSOU11TjZPTkFxMFZCTVR3ejVzNzhLTlhKV0R0N25aSHFzd3FlR2x0RllLWkNaQkJRWlg2TXlFSTQtdnlXUFp0b0hxV0xwMFVEVkM2LTE?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[코인베이스 99.78달러에 지지선 시험대, 거래량 적은 하락] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[오라클·마이크론 실적 앞두고 주목할 AI 투자 변수] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "AMD 주가 하락에도 매수 의견 우세, 월가 목표가는",
+      "title": "미국·인도 무역협정 서명, 관세율은 여전히 불투명",
       "source": "byul.ai",
       "time_ago": "4일 전",
       "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GSWZ0OWdaZEtkd2hjQUd3ZWxQbV91VHZTanJpVEJPX01Bb09COHgwZXdkZTJudENaMXp6NzlvbHdYd293bVdvWmhSSXh4dDRwOHFNSHBCZl8?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYX0poYmtVMzV1NGVRQzhCSXF0TFkxRXktRkpJNkdkRFVfNFVFMzhxb3p6MFliOWdOZU8zY1FIOGF0bzZKSkJ2VTcyVDZYT2NHdlZuOC1UTTY?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[AMD 주가 하락에도 매수 의견 우세, 월가 목표가는] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[미국·인도 무역협정 서명, 관세율은 여전히 불투명] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "J&J 다잘렉스 파스프로 병용요법, 7년 가까이 지속된 반응",
+      "title": "SK하이닉스, GSA 어워즈 2년 연속 수상",
       "source": "byul.ai",
       "time_ago": "6일 전",
       "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZWTdlOVl3dEplX2pJcklSOVBXTENBZzBFZEZzSlBVTXVPcGxfME1FQWlwdG9zcWZwM2pNdmQ2VGRLZFNwYjVTSzRiWm0zSGdhLXBaVlBqNVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QVW5OUGJmQXVzREV2WjN5LW9GVUNrSFFjdm9YNHFuMjFMMlFuZ2RpTnpJbGRmWHo5bXFSMzJIMlJnVzZkSTM5SXlaY0hkZVNkbkVJNVEzS3M?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[J&J 다잘렉스 파스프로 병용요법, 7년 가까이 지속된 반응] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[SK하이닉스, GSA 어워즈 2년 연속 수상] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "딥시크, 2500억 달러 가치로 상하이 상장 추진 보도",
+      "title": "유럽 천연가스 2.6% 하락, 공급 우려 덜어낸 배경",
       "source": "byul.ai",
-      "time_ago": "7일 전",
+      "time_ago": "5일 전",
       "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtbE40dlNPTFVVSXl2TFhYRFJjT04ydzhLelJobWdVUHhNWV96NFo4bE5jQmJza2pzMkhSRHl3V1NjTWhmR1NTc2dKSlZZQ3I2N2tKVXdldUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40QmVLT1hmbzB1SnF5NkVjc3NRdGlGQzY4VU5rZ0IySmsyQ1hkemxBNEtuV2xOMElmOUZONWZ3bUhhOXRDVUNEbzE0Z1pNR0s1bkN2Qlo0a1k?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[딥시크, 2500억 달러 가치로 상하이 상장 추진 보도] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[유럽 천연가스 2.6% 하락, 공급 우려 덜어낸 배경] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "엔비디아, 쇼핑 AI 확장 청사진 공개하고 추론 비용 잡는다",
+      "title": "엔비디아에 경고음, 엔스케일 공사 중단에 앤트로픽 450억 달러 계약 변수",
       "source": "byul.ai",
       "time_ago": "7일 전",
       "category": "💻 기술/AI",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwR1Y4bk03eFdSYWZKTEZvTUJqcUN0dXdTeEhuSUhNX2x3VGNoX0dDdnlUaWFmUG5tZFRhcGdGQVlad2N1TzFPLXFhSWRBWkllX3M1VWpNQnU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rc1JRbU10LTFWN0xDMTJyeng3ZkRRR0w2eVo1R3VNSFBGbWxvT0hyLTFWT2k0LU5RczZvTXAtbGhsOEhrV3B5QnIyYnY1cjlua0c0cmNKVnk?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[엔비디아, 쇼핑 AI 확장 청사진 공개하고 추론 비용 잡는다] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "ai_interpretation": "[엔비디아에 경고음, 엔스케일 공사 중단에 앤트로픽 450억 달러 계약 변수] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
+      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
+    },
+    {
+      "title": "국제유가 소폭 상승, 기술적 반등 가능성",
+      "source": "byul.ai",
+      "time_ago": "5일 전",
+      "category": "⚡ 속보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fTFNhdFJhUnFURWlTNFE5QkdoRktSUDN1eTBFdUl2a1BkOVQwbm5ZbDAwTXpaVDdtdGlJVUxUZ09aTHd0VmVNSmNTQWQ2emxpUV9BbUZLXzc?oc=5",
+      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
+      "ai_interpretation": "[국제유가 소폭 상승, 기술적 반등 가능성] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
+      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
+    },
+    {
+      "title": "엔비디아, 미국 수출규정 준수 AI칩 중국 선적 중단 - 소식통",
+      "source": "byul.ai",
+      "time_ago": "4일 전",
+      "category": "💻 기술/AI",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ud01ySHBjNXgzc2xLRWVUa3pUQ3JVbVpSUXBXY1hLbl9UT29qTWswSnlIaWEtLVdCX3ZFWWcwUXNyN1hTNmFrYjBlcUkxTVhWanJpSUxmTkE?oc=5",
+      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
+      "ai_interpretation": "[엔비디아, 미국 수출규정 준수 AI칩 중국 선적 중단 - 소식통] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
+      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
+    },
+    {
+      "title": "FDA 루캄지 승인, 노스웨이 빌뉴스 공장 미국 공급길 열려",
+      "source": "byul.ai",
+      "time_ago": "11일 전",
+      "category": "⚡ 속보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ibjVDMjRSTXU4cE9ON0MtajNoWHg3bUtNYUEwQWFkTmlVSjREYWcxR0h5QXFfRVlwUkV1UWo0VXlDelpqX0YxbE12T0ZaYjFCaEhYSXB5bVE?oc=5",
+      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
+      "ai_interpretation": "[FDA 루캄지 승인, 노스웨이 빌뉴스 공장 미국 공급길 열려] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     }
