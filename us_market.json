@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026년 12월 29일(화) 21:09:02 KST",
+  "updated_at": "2026년 12월 30일(수) 05:19:48 KST",
   "macro_indicators": [
     {
       "name": "원/달러 환율",
@@ -9,8 +9,8 @@
     },
     {
       "name": "나스닥 선물",
-      "value": "28,082.75",
-      "change": "-0.36%",
+      "value": "28,002.75",
+      "change": "-0.65%",
       "status": "NQ=F"
     },
     {
@@ -21,47 +21,47 @@
     },
     {
       "name": "비트코인 (BTC)",
-      "value": "64,966,000원 ($47,077)",
-      "change": "-1.67%",
+      "value": "64,770,000원 ($46,935)",
+      "change": "-1.96%",
       "status": "업비트/KRW"
     },
     {
       "name": "이더리움 (ETH)",
-      "value": "2,085,000원 ($1,511)",
-      "change": "-1.60%",
+      "value": "2,071,000원 ($1,501)",
+      "change": "-2.27%",
       "status": "업비트/KRW"
     },
     {
       "name": "VIX 지수 (공포지수)",
-      "value": "16.03",
-      "change": "+3.89%",
+      "value": "15.60",
+      "change": "+1.10%",
       "status": "변동성 지수"
     }
   ],
   "indices": [
     {
       "name": "S&P 500",
-      "value": "7,418.97",
-      "change": "-0.16%"
+      "value": "7,393.60",
+      "change": "-0.34%"
     },
     {
       "name": "다우존스",
-      "value": "50,481.92",
-      "change": "-0.11%"
+      "value": "50,490.54",
+      "change": "+0.02%"
     },
     {
       "name": "나스닥",
-      "value": "25,090.63",
-      "change": "-0.38%"
+      "value": "24,928.74",
+      "change": "-0.65%"
     },
     {
       "name": "필라델피아 반도체",
-      "value": "9,825.07",
-      "change": "+0.84%"
+      "value": "9,628.10",
+      "change": "-2.00%"
     },
     {
       "name": "러셀 2000",
-      "value": "2,692.19",
+      "value": "2,683.07",
       "change": "-0.34%"
     }
   ],
@@ -73,16 +73,16 @@
     },
     {
       "tenor": "미국 10년물 국채금리 (^TNX)",
-      "yield_rate": "5.036%",
-      "change": "+0.16%"
+      "yield_rate": "5.064%",
+      "change": "+0.56%"
     },
     {
       "tenor": "미국 30년물 국채금리 (^TYX)",
-      "yield_rate": "5.438%",
-      "change": "+0.11%"
+      "yield_rate": "5.460%",
+      "change": "+0.40%"
     }
   ],
-  "detailed_capital_flow_report": "\n        <div class=\"bg-gray-50 p-6 rounded-2xl border border-gray-200 space-y-6\">\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-red-600\">🔥</span> 1. 월가 자금 유입 대표 섹터 & 주요 기업 심층 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              이번 장에서는 엔비디아(NVDA), 마이크로소프트(MSFT), 메타(META) 등 AI 핵심 빅테크 기업들로 대규모 기관 자금 매수세가 강하게 유입되었습니다. 차세대 AI 클라우드 데이터센터 투자 확대 호재에 힘입어 관련 하드웨어 밸류체인이 강세를 이끌었습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-blue-600\">🔵</span> 2. 하방 압력 섹터 & 차익실현 유출 원인 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미 국채 10년물 금리가 5.036% 수준으로 오르며 밸류에이션 경계감이 부각되었습니다. 이에 따라 러셀 2000 소형주 및 부채 비율이 높은 전통 제조업 섹터는 차익실현 압력을 받았습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-indigo-600\">🌐</span> 3. 매크로 지표(금리/환율/VIX) & 가상자산 자금 흐름\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              원/달러 환율은 1,380.50원선, VIX 공포지수는 16.03를 기록하고 있습니다. 가상자산 시장에서는 비트코인(64,966,000원 ($47,077))이 범주 내 박스권 흐름을 유지 중입니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-emerald-600\">🇰🇷</span> 4. 한국 증시(국장) 연계 심층 대응 & 개별 수혜주 전략\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미장 AI 반도체 강세에 연동되어 국내 삼성전자, SK하이닉스, 한미반도체 등 HBM 및 반도체 장비 밸류체인으로의 외국인 수급 유입이 기대됩니다. 장초반 외국인 수급 지지를 확인한 뒤 대안 섹터와 함께 분할 대응하는 전략이 유효합니다.\n            </p>\n          </div>\n        </div>\n        ",
+  "detailed_capital_flow_report": "\n        <div class=\"bg-gray-50 p-6 rounded-2xl border border-gray-200 space-y-6\">\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-red-600\">🔥</span> 1. 월가 자금 유입 대표 섹터 & 주요 기업 심층 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              이번 장에서는 필라델피아 반도체 지수가 -2.00% 하락하면서 AI 및 반도체 밸류체인 주요 종목군으로 강한 차익실현 매물이 출회되었습니다. 엔비디아, 마이크론 등 주요 칩 제조사의 단기 변동성 확대가 지수 전반의 하방 압력으로 작용했습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-blue-600\">🔵</span> 2. 하방 압력 섹터 & 차익실현 유출 원인 분석\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              미 국채 10년물 금리가 5.064% 수준으로 오르며 밸류에이션 경계감이 부각되었습니다. 이에 따라 러셀 2000 소형주 및 부채 비율이 높은 전통 제조업 섹터는 차익실현 압력을 받았습니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-indigo-600\">🌐</span> 3. 매크로 지표(금리/환율/VIX) & 가상자산 자금 흐름\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              원/달러 환율은 1,380.50원선, VIX 공포지수는 15.60를 기록하고 있습니다. 가상자산 시장에서는 비트코인(64,770,000원 ($46,935))이 범주 내 박스권 흐름을 유지 중입니다.\n            </p>\n          </div>\n\n          <div>\n            <h4 class=\"text-base font-extrabold text-gray-900 border-b border-gray-200 pb-2 flex items-center gap-2\">\n              <span class=\"text-emerald-600\">🇰🇷</span> 4. 한국 증시(국장) 연계 심층 대응 & 개별 수혜주 전략\n            </h4>\n            <p class=\"text-sm text-gray-800 leading-relaxed mt-2\">\n              필라델피아 반도체 지수 급락 및 코스피 200 지수(-2.10%) 약세에 연동되어 국내 삼성전자, SK하이닉스, 한미반도체 등 반도체 장비 밸류체인은 장초반 하방 압력을 받을 수 있습니다. 시초가 과열 추격 매수를 자제하고, 외국인 수급 전환을 확인한 후 분할 접근하는 리스크 관리가 유효합니다.\n            </p>\n          </div>\n        </div>\n        ",
   "categorized_news": [
     {
       "title": "byul 개발자 API - 시장 뉴스 REST, MCP, WebSocket",
@@ -164,7 +164,7 @@
     {
       "title": "학자금 대출 연체 급증, 채무불이행 피하는 방법",
       "source": "byul.ai",
-      "time_ago": "2시간 전",
+      "time_ago": "10시간 전",
       "category": "⚡ 속보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yZ0pBY0stdUJtQXdXVU1OX3BjamlmTUtmdkhzVHFvTEFQRlluSk41UmFUZ0FmYXQ3ZVFsSHlhYldoU043SF9OWmY2NWVWNUZfcWREaURCZjM?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
@@ -217,20 +217,9 @@
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     },
     {
-      "title": "재즈 파마 JZP6979 초기 시험서 발작 97% 감소",
-      "source": "byul.ai",
-      "time_ago": "24일 전",
-      "category": "⚡ 속보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02ZzZnaGgyUVJTSFlhMGlqZnc1WHIyYi13RnVQeXg4Y0RsclRtRl9abUJCS0xodnRKcHJHZ3Vld0FyZzR0WDE5WEx3cW1JUEJsaUJ0U1FCNWI?oc=5",
-      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
-      "ai_interpretation": "[재즈 파마 JZP6979 초기 시험서 발작 97% 감소] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
-      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
-      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
-    },
-    {
       "title": "byul - 가장 빠른 경제 뉴스, 속보 알림",
       "source": "byul.ai",
-      "time_ago": "619일 전",
+      "time_ago": "620일 전",
       "category": "⚡ 속보",
       "link": "https://news.google.com/rss/articles/CBMiMkFVX3lxTE1kNkpwaHFuSzJBTGc5VzVBSW5NdTN6b0RDeG5rUTRCTzJ4T3VXaDFpVjdB?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
@@ -246,6 +235,17 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2ZzZvZ2NPTmNWOFJlYzNWSlkzbDZtTDlPbldLRWxrTHpWZlRaWkh1MDlWRHFTcUNHbi1EOW9ITlR3Q2FGWmh2eGZwc1NORXdHbklqdmE4YXU?oc=5",
       "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
       "ai_interpretation": "[SK하이닉스, HBM4E 양산 돌입…8단 제품부터] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
+      "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
+      "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
+    },
+    {
+      "title": "특허 절벽 앞둔 사노피, 인스메드 410억 달러 인수 합의",
+      "source": "byul.ai",
+      "time_ago": "35일 전",
+      "category": "⚡ 속보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBeWdxTFlIVEJudDRKbkxPUG9SUzh1azJvYjhjM2FkT2dkakF5aWlxVDdfUUpLOFkyeUUxbW9GRG81VzNuNzZPeXJMb0Zza3otVUw4d1pUa28?oc=5",
+      "summary": "byul.ai에서 보도한 당일 실시간 핵심 증시 속보 기사입니다.",
+      "ai_interpretation": "[특허 절벽 앞둔 사노피, 인스메드 410억 달러 인수 합의] 관련 이슈는 장중 관련 종목 테마 수급 및 투자 심리에 직접적인 연관을 줍니다.",
       "korea_impact": "🇰🇷 국내 연관 테마주 및 관련 산업 섹터의 수급 변동성에 유의하세요.",
       "investor_opinion": "💡 외인/기관 수급 지지선 확인 후 신중한 분할 대응 권장."
     }
